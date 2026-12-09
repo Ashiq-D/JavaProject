@@ -60,4 +60,4 @@ java Start
 ## 👨‍💻 Author
 
 **Md. Ashiq Bin Hamid**, CSE @ AIUB
-[GitHub](https://github.com/Ashiq-D) · [LinkedIn](https://linkedin.com/in/ashiq-bin-hamid)
+[GitHub](https://github.com/Ashiq-D) · [LinkedIn](https://www.linkedin.com/in/ashiqbinhamid/)
